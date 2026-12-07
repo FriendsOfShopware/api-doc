@@ -1,5 +1,10 @@
 [
     {
+        "url": "\/version\/6.7.17.0\/store-api.json",
+        "name": "6.7.17.0 | Store API",
+        "version": "6.7.17.0"
+    },
+    {
         "url": "\/version\/6.7.16.2\/store-api.json",
         "name": "6.7.16.2 | Store API",
         "version": "6.7.16.2"
